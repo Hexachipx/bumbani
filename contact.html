@@ -1,503 +1,1161 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zxx">
+
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
 
-<title>Sensai - HTML 5 Template Preview</title>
+    <!--========= Required meta tags =========-->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<!-- Fav Icon -->
-<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <title>Innomax - Technology & IT Startup HTML Template</title>
 
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="images/x-icon"/>
 
-<!-- Stylesheets -->
-<link href="assets/css/font-awesome-all.css" rel="stylesheet">
-<link href="assets/css/flaticon.css" rel="stylesheet">
-<link href="assets/css/owl.css" rel="stylesheet">
-<link href="assets/css/bootstrap.css" rel="stylesheet">
-<link href="assets/css/jquery.fancybox.min.css" rel="stylesheet">
-<link href="assets/css/animate.css" rel="stylesheet">
-<link href="assets/css/aos.css" rel="stylesheet">
-<link href="assets/css/jquery-ui.css" rel="stylesheet">
-<link href="assets/css/nice-select.css" rel="stylesheet">
-<link href="assets/css/elpath.css" rel="stylesheet">
-<link href="assets/css/color.css" id="jssDefault" rel="stylesheet">
-<link href="assets/css/rtl.css" rel="stylesheet">
-<link href="assets/css/style.css" rel="stylesheet">
-<link href="assets/css/module-css/page-title.css" rel="stylesheet">
-<link href="assets/css/module-css/contact.css" rel="stylesheet">
-<link href="assets/css/module-css/cta.css" rel="stylesheet">
-<link href="assets/css/responsive.css" rel="stylesheet">
-
+    <!-- css include -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet" href="assets/css/swiper.min.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/odometer.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/cursor.css">
+    <link rel="stylesheet" href="assets/css/custom-font.css">
+    <link rel="stylesheet" href="assets/css/main.css">
 </head>
 
+<body class="sco_agency">
 
-<!-- page wrapper -->
-<body>
+<!-- backtotop - start -->
+<div class="xb-backtotop">
+    <a href="#" class="scroll">
+        <i class="far fa-arrow-up"></i>
+    </a>
+</div>
+<!-- backtotop - end -->
 
-    <div class="boxed_wrapper ltr">
+    <!-- Preloader - Start -->
+    <div id="xb-loadding" class="xb-loader"><div class="xb-dual-ring"></div></div>
+    <!-- Preloader - End -->
 
+<div class="body_wrap">
 
-        <!-- preloader -->
-        <div class="loader-wrap">
-            <div class="preloader">
-                <div class="preloader-close">close</div>
-                <div id="handle-preloader" class="handle-preloader">
-                    <div class="animation-preloader">
-                        <div class="spinner"></div>
-                        <div class="txt-loading">
-                            <span data-text-preloader="s" class="letters-loading">
-                                s
-                            </span>
-                            <span data-text-preloader="e" class="letters-loading">
-                                e
-                            </span>
-                            <span data-text-preloader="n" class="letters-loading">
-                                n
-                            </span>
-                            <span data-text-preloader="s" class="letters-loading">
-                                s
-                            </span>
-                            <span data-text-preloader="a" class="letters-loading">
-                                a
-                            </span>
-                            <span data-text-preloader="i" class="letters-loading">
-                                i
-                            </span>
-                        </div>
-                    </div>   
-                </div>
+    <!-- header start -->
+    <header id="xb-header-area" class="header-area header-style-two header-transparent">
+        <div class="header-top">
+            <span>Get 15% off on all annual plans until September 30! Join Texpo as we transform SEO 🚀</span>
+            <span><a href="#!">Learn more</a><i class="far fa-angle-right"></i></span>
+            <div class="header-shape">
+                <div class="shape shape--one"><img src="assets/img/shape/trangle-shape.png" alt=""></div>
+                <div class="shape shape--two"><img src="assets/img/shape/trangle-shape.png" alt=""></div>
             </div>
         </div>
-        <!-- preloader end -->
-
-
-        <!-- page-direction -->
-        <div class="page_direction">
-            <div class="demo-rtl direction_switch"><button class="rtl">RTL</button></div>
-            <div class="demo-ltr direction_switch"><button class="ltr">LTR</button></div>
-        </div>
-        <!-- page-direction end -->
-
-
-        <!--Search Popup-->
-        <div id="search-popup" class="search-popup">
-            <div class="popup-inner">
-                <div class="upper-box clearfix">
-                    <figure class="logo-box pull-left"><a href="index.html"><img src="assets/images/logo.png" alt=""></a></figure>
-                    <div class="close-search pull-right"><span class="icon-44"></span></div>
-                </div>
-                <div class="overlay-layer"></div>
-                <div class="auto-container">
-                    <div class="search-form">
-                        <form method="post" action="index.html">
-                            <div class="form-group">
-                                <fieldset>
-                                    <input type="search" class="form-control" name="search-input" value="" placeholder="Type your keyword and hit" required >
-                                    <button type="submit"><i class="icon-1"></i></button>
-                                </fieldset>
-                            </div>
-                        </form>
+        <div class="xb-header stricky">
+            <div class="container">
+                <div class="header__wrap ul_li_between">
+                    <div class="header-logo">
+                        <a href="index.html"><img src="assets/img/logo/logo-black.svg" alt=""></a>
                     </div>
-                </div>
-            </div>
-        </div>
-
-
-        <!-- main header -->
-        <header class="main-header header-style-one">
-            <!-- header-lower -->
-            <div class="header-lower">
-                <div class="auto-container">
-                    <div class="outer-box">
-                        <div class="logo-box">
-                            <figure class="logo"><a href="index.html"><img src="assets/images/logo.png" alt=""></a></figure>
-                        </div>
-                        <div class="menu-area">
-                            <!--Mobile Navigation Toggler-->
-                            <div class="mobile-nav-toggler">
-                                <i class="icon-bar"></i>
-                                <i class="icon-bar"></i>
-                                <i class="icon-bar"></i>
-                            </div>
-                            <nav class="main-menu navbar-expand-md navbar-light clearfix">
-                                <div class="collapse navbar-collapse show clearfix" id="navbarSupportedContent">
-                                    <ul class="navigation clearfix">
-                                        <li class="dropdown"><a href="index.html">Home</a>
-                                            <ul>
-                                                <li><a href="index.html">Image Generate</a></li>
-                                                <li><a href="index-2.html">Image Generator Dark</a></li>
-                                                <li><a href="index-3.html">AI Writer</a></li>
-                                                <li><a href="index-4.html">AI Audio</a></li>
-                                                <li><a href="index-5.html">AI Video</a></li>
-                                                <li><a href="index-6.html">AI Chatbot</a></li>
-                                                <li><a href="index-7.html">AI SAAS</a></li>
-                                            </ul>
-                                        </li> 
-                                        <li><a href="about.html">About</a></li> 
-                                        <li class="dropdown"><a href="#">Pages</a>
-                                            <ul>
-                                                <li class="dropdown"><a href="#">Our Services</a>
-                                                    <ul>
-                                                        <li><a href="service.html">Services One</a></li>
-                                                        <li><a href="service-2.html">Services Two</a></li>
-                                                    </ul>
-                                                </li>
-                                                <li class="dropdown"><a href="#">FAQ’s</a>
-                                                    <ul>
-                                                        <li><a href="faq.html">FAQ’s One</a></li>
-                                                        <li><a href="faq-2.html">FAQ’s Two</a></li>
-                                                    </ul>
-                                                </li>
-                                                <li class="dropdown"><a href="#">Pricing</a>
-                                                    <ul>
-                                                        <li><a href="pricing.html">Pricing One</a></li>
-                                                        <li><a href="pricing-2.html">Pricing Two</a></li>
-                                                    </ul>
-                                                </li>
-                                                <li class="dropdown"><a href="#">Testimonials</a>
-                                                    <ul>
-                                                        <li><a href="testimonial.html">Testimonials One</a></li>
-                                                        <li><a href="testimonial-2.html">Testimonials Two</a></li>
-                                                        <li><a href="testimonial-3.html">Testimonials Three</a></li>
-                                                    </ul>
-                                                </li>
-                                                <li class="dropdown"><a href="#">Shop</a>
-                                                    <ul>
-                                                        <li><a href="shop.html">Our Shop</a></li>
-                                                        <li><a href="shop-details.html">Shop Details</a></li>
-                                                        <li><a href="cart.html">Cart</a></li>
-                                                        <li><a href="checkout.html">Checkout</a></li>
-                                                    </ul>
-                                                </li>
-                                                <li><a href="team.html">Our Team</a></li>
-                                                <li><a href="error.html">404</a></li>
-                                            </ul>
-                                        </li> 
-                                        <li class="dropdown"><a href="#">News</a>
-                                            <ul>
-                                                <li><a href="blog.html">Blog Grid</a></li>
-                                                <li><a href="blog-2.html">Blog Standard</a></li>
-                                                <li><a href="blog-details.html">Blog Details</a></li>
-                                            </ul>
-                                        </li>  
-                                        <li class="current"><a href="contact.html">Contact Us</a></li> 
+                    <div class="main-menu__wrap ul_li navbar navbar-expand-xl">
+                        <nav class="main-menu collapse navbar-collapse">
+                            <ul>
+                                <li class="menu-item-has-children">
+                                    <a href="index.html"><span>Home</span></a>
+                                    <ul class="submenu">
+                                        <li><a href="index.html"><span>SEO Agency</span></a></li>
+                                        <li><a href="home-2.html"><span>It Services</span></a></li>
+                                        <li><a href="home-3.html"><span>AI & Data Solutions</span></a></li>
+                                        <li><a href="home-4.html"><span>Cyber Security</span></a></li>
+                                        <li><a href="home-5.html"><span>Cloud and Devops</span></a></li>
+                                        <li><a href="home-6.html"><span>Help desk SaaS</span></a></li>
                                     </ul>
-                                </div>
-                            </nav>
-                        </div>
-                        <div class="menu-right-content">
-                            <div class="search-box-outer search-toggler mr_30"><i class="icon-1"></i></div>
-                            <div class="btn-box"><a href="index.html" class="theme-btn btn-one">Account</a></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!--sticky Header-->
-            <div class="sticky-header">
-                <div class="auto-container">
-                    <div class="outer-box">
-                        <div class="logo-box">
-                            <figure class="logo"><a href="index.html"><img src="assets/images/logo.png" alt=""></a></figure>
-                        </div>
-                        <div class="menu-area">
-                            <nav class="main-menu clearfix">
-                                <!--Keep This Empty / Menu will come through Javascript-->
-                            </nav>
-                        </div>
-                        <div class="menu-right-content">
-                            <div class="search-box-outer search-toggler mr_30"><i class="icon-1"></i></div>
-                            <div class="btn-box"><a href="index.html" class="theme-btn btn-one">Account</a></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </header>
-        <!-- main-header end -->
-
-
-        <!-- Mobile Menu  -->
-        <div class="mobile-menu">
-            <div class="menu-backdrop"></div>
-            <div class="close-btn"><i class="fas fa-times"></i></div>
-            
-            <nav class="menu-box">
-                <div class="nav-logo"><a href="index.html"><img src="assets/images/logo-2.png" alt="" title=""></a></div>
-                <div class="menu-outer"><!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header--></div>
-                <div class="contact-info">
-                    <h4>Contact Info</h4>
-                    <ul>
-                        <li>Chicago 12, Melborne City, USA</li>
-                        <li><a href="tel:+8801682648101">+88 01682648101</a></li>
-                        <li><a href="mailto:info@example.com">info@example.com</a></li>
-                    </ul>
-                </div>
-                <div class="social-links">
-                    <ul class="clearfix">
-                        <li><a href="index.html"><span class="fab fa-twitter"></span></a></li>
-                        <li><a href="index.html"><span class="fab fa-facebook-square"></span></a></li>
-                        <li><a href="index.html"><span class="fab fa-pinterest-p"></span></a></li>
-                        <li><a href="index.html"><span class="fab fa-instagram"></span></a></li>
-                        <li><a href="index.html"><span class="fab fa-youtube"></span></a></li>
-                    </ul>
-                </div>
-            </nav>
-        </div><!-- End Mobile Menu -->
-
-
-        <!-- page-title -->
-        <section class="page-title centred pt_130 pb_150">
-            <div class="pattern-layer">
-                <div class="pattern-1" style="background-image: url(assets/images/shape/shape-64.png);"></div>
-                <div class="pattern-2" style="background-image: url(assets/images/shape/shape-65.png);"></div>
-            </div>
-            <div class="auto-container">
-                <div class="content-box">
-                    <h1>Contact Us</h1>
-                    <ul class="bread-crumb mt_20 clearfix">
-                        <li><a href="index.html">Home</a></li>
-                        <li>Contact</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-        <!-- page-title end -->
-
-
-        <!-- google-map-section -->
-        <section class="google-map-section pb_150">
-            <div class="default-pattern">
-                <div class="pattern-1" style="background-image: url(assets/images/shape/shape-68.png);"></div>
-                <div class="pattern-2" style="background-image: url(assets/images/shape/shape-69.png);"></div>
-            </div>
-            <div class="auto-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55945.16225505631!2d-73.90847969206546!3d40.66490264739892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sbd!4v1601263396347!5m2!1sen!2sbd" width="600" height="535" frameborder="0" style="border:0; width: 100%" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
-            </div>
-        </section>
-        <!-- google-map-section end -->
-
-
-        <!-- contact-info-section -->
-        <section class="contact-info-section centred pt_150 pb_120">
-            <div class="auto-container">
-                <div data-animation-box class="sec-title mb_55">
-                    <span data-animation-text class="sub-title overlay-anim-white-bg" data-animation="overlay-animation">Contact Info</span>
-                    <h2>Contact Information</h2>
-                </div>
-                <div class="row clearfix">
-                    <div class="col-lg-4 col-md-6 col-sm-12 info-block">
-                        <div class="info-block-one aos-init aos-animate" data-aos="fade-up" data-aos-easing="linear" data-aos-duration="700">
-                            <div class="inner-box">
-                                <div class="icon-box"><i class="icon-48"></i></div>
-                                <h3>Our Location</h3>
-                                <p>1901 Thornridge Cir. Shiloh, <br>Hawaii 81063</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 info-block">
-                        <div class="info-block-one aos-init aos-animate" data-aos="fade-up" data-aos-easing="linear" data-aos-duration="900">
-                            <div class="inner-box">
-                                <div class="icon-box"><i class="icon-49"></i></div>
-                                <h3>Email Address</h3>
-                                <p><a href="mailto:contact@example.com">contact@example.com</a><br><a href="mailto:support@example.com">support@example.com</a></p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 info-block">
-                        <div class="info-block-one aos-init aos-animate" data-aos="fade-up" data-aos-easing="linear" data-aos-duration="1100">
-                            <div class="inner-box">
-                                <div class="icon-box"><i class="icon-50"></i></div>
-                                <h3>Phone Number</h3>
-                                <p>Emergency Cases <br><a href="tel:2085550112">+(208) 555-0112</a> (24/7)</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- contact-info-section end -->
-
-
-        <!-- contact-section -->
-        <section class="contact-section pt_140 pb_150">
-            <div class="auto-container">
-                <div data-animation-box class="sec-title mb_55 centred">
-                    <span data-animation-text class="sub-title overlay-anim-white-bg" data-animation="overlay-animation">Contact Form</span>
-                    <h2>Get in Touch</h2>
-                </div>
-                <div class="form-inner">
-                    <form method="post" action="sendemail.php" id="contact-form"> 
-                        <div class="row clearfix">
-                            <div class="col-lg-6 col-md-6 col-sm-12 form-group">
-                                <input type="text" name="username" placeholder="Your Name" required="">
-                            </div>
-                            <div class="col-lg-6 col-md-6 col-sm-12 form-group">
-                                <input type="email" name="email" placeholder="Your email" required="">
-                            </div>
-                            <div class="col-lg-6 col-md-6 col-sm-12 form-group">
-                                <input type="text" name="phone" required="" placeholder="Phone">
-                            </div>
-                            <div class="col-lg-6 col-md-6 col-sm-12 form-group">
-                                <input type="text" name="subject" required="" placeholder="Subject">
-                            </div>
-                            <div class="col-lg-12 col-md-12 col-sm-12 form-group">
-                                <textarea name="message" placeholder="Type message"></textarea>
-                            </div>
-                            <div class="col-lg-12 col-md-12 col-sm-12 form-group message-btn centred">
-                                <button class="theme-btn btn-one" type="submit" name="submit-form">Post a Comment</button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </section>
-        <!-- contact-section end -->
-
-
-        <!-- cta-section -->
-        <section class="cta-section">
-            <div class="bg-color"></div>
-            <div class="auto-container">
-                <div class="inner-container">
-                    <div class="pattern-layer">
-                        <div class="pattern-1" style="background-image: url(assets/images/shape/shape-23.png);"></div>
-                        <div class="pattern-2 rotate-me" style="background-image: url(assets/images/shape/shape-24.png);"></div>
-                        <div class="pattern-3 rotate-me" style="background-image: url(assets/images/shape/shape-25.png);"></div>
-                        <div class="pattern-4 rotate-me" style="background-image: url(assets/images/shape/shape-26.png);"></div>
-                    </div>
-                    <div class="inner-box">
-                        <h2>The #1 rated AI Audio software <br />on the planet</h2>
-                        <div class="btn-box">
-                            <a href="index-4.html" class="theme-btn btn-two mr_20">Generate Now</a>
-                            <a href="contact.html" class="theme-btn btn-one">Need Support</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- cta-section end -->
-
-
-        <!-- main-footer -->
-        <footer class="main-footer">
-            <div class="auto-container">
-                <div class="widget-section">
-                    <div class="row clearfix">
-                        <div class="col-lg-3 col-md-6 col-sm-12 footer-column">
-                            <div class="footer-widget logo-widget">
-                                <figure class="footer-logo"><a href="index.html"><img src="assets/images/logo-2.png" alt=""></a></figure>
-                                <p>Combined with a handy platform and top-notch support from our in-house production team</p>
-                                <ul class="social-links clearfix">
-                                    <li><a href="index.html"><i class="fa-brands fa-facebook"></i></a></li>
-                                    <li><a href="index.html"><i class="fa-brands fa-twitter"></i></a></li>
-                                    <li><a href="index.html"><i class="fa-brands fa-linkedin"></i></a></li>
-                                    <li><a href="index.html"><i class="fa-brands fa-dribbble"></i></a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-md-6 col-sm-12 footer-column">
-                            <div class="footer-widget links-widget ml_60">
-                                <div class="widget-title">
-                                    <h3>Resources</h3> 
-                                </div>
-                                <div class="widget-content">
-                                    <ul class="links-list clearfix">
-                                        <li><a href="about.html">About</a></li>
-                                        <li><a href="contact.html">Contact</a></li>
-                                        <li><a href="blog.html">Blog</a></li>
-                                        <li><a href="shop.html">Affiliates</a></li>
-                                        <li><a href="contact.html">Help</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-md-6 col-sm-12 footer-column">
-                            <div class="footer-widget links-widget">
-                                <div class="widget-title">
-                                    <h3>Primary Pages</h3> 
-                                </div>
-                                <div class="widget-content">
-                                    <ul class="links-list clearfix">
-                                        <li><a href="index.html">Privacy</a></li>
-                                        <li><a href="index.html">Press</a></li>
-                                        <li><a href="index.html">Terms & Conditions</a></li>
-                                        <li><a href="index.html">Refund Policy</a></li>
-                                        <li><a href="index.html">Sitemap</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-3 col-md-6 col-sm-12 footer-column">
-                            <div class="footer-widget subscribe-widget">
-                                <div class="widget-title">
-                                    <h3>Subscribe Newsletter</h3> 
-                                </div>
-                                <div class="widget-content">
-                                    <p>Combined with a handy platform and top-notch support from our in-house production team</p>
-                                    <div class="form-inner">
-                                        <form method="post" action="contact.html">
-                                            <div class="form-group">
-                                                <input type="email" name="email" placeholder="Email Address" required>
-                                                <button type="submit" class="theme-btn btn-one">Subscribe</button>
+                                </li>
+                                <li class="menu-item-has-children megamenu">
+                                    <a href="#!"><span>company</span></a>
+                                    <ul class="submenu">
+                                        <li>
+                                            <div class="mega_menu_wrapper">
+                                                <div class="container">
+                                                    <div class="mega_menu_wrapper_inner">
+                                                        <div class="row">
+                                                            <div class="col-xl-9">
+                                                                <div class="megamenu_pages_wrapper mb-5">
+                                                                    <div class="row g-10">
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2" href="about.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_01.svg" alt="">
+                                                                                    </small>
+                                                                                    <small class="iconbox_title">About Us</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">
+                                                                                    Learn more about Innomax
+                                                                                </span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2" href="pricing.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_02.svg" alt="">
+                                                                                    </small>
+                                                                                    <small class="iconbox_title">Our Pricing</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">
+                                                                                    Streamlined Pricing </span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2" href="team.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_03.svg" alt="">
+                                                                                    </small>
+                                                                                    <small class="iconbox_title">Our team</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">
+                                                                                    We are friendly Join our team.
+                                                                                </span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2"
+                                                                                href="service.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_04.svg" alt="">
+                                                                                    </small>
+                                                                                    <small class="iconbox_title">Services</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">
+                                                                                    Happy to help you!
+                                                                                </span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2"
+                                                                                href="service-details.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_05.svg" alt="">
+                                                                                    </small>
+                                                                                    <small
+                                                                                        class="iconbox_title">Services details</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">
+                                                                                    Happy to help you!
+                                                                                </span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2"
+                                                                                href="casestudy.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_06.svg" alt="">
+                                                                                    </small>
+                                                                                    <small
+                                                                                        class="iconbox_title">Casestudy</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">
+                                                                                    Explore our all casestudy.
+                                                                                </span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2" href="career.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_07.svg" alt="">
+                                                                                    </small>
+                                                                                    <small
+                                                                                        class="iconbox_title">Career</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">
+                                                                                    Happy to help you! </span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2"
+                                                                                href="career-details.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_08.svg" alt="">
+                                                                                    </small>
+                                                                                    <small class="iconbox_title">Career details</small>
+                                                                                </span>
+                                                                                <span class="description mb-0"> We are friendly Join our team.</span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2"
+                                                                                href="casestudy-details.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_09.svg" alt="">
+                                                                                    </small>
+                                                                                    <small
+                                                                                        class="iconbox_title">Casestudy details</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">Explore our all casestudy.</span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2" href="terms-conditions.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_10.svg" alt="">
+                                                                                    </small>
+                                                                                    <small
+                                                                                        class="iconbox_title">Terms & Conditions</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">Your Rights and Responsibilities.</span>
+                                                                            </a>
+                                                                        </div>
+                                                                        <div class="col-xl-4 col-md-4">
+                                                                            <a class="iconbox_block_2" href="privacy-policy.html">
+                                                                                <span class="icon_title_wrap">
+                                                                                    <small class="iconbox_icon">
+                                                                                        <img src="assets/img/icon/m_11.svg" alt="">
+                                                                                    </small>
+                                                                                    <small class="iconbox_title">Privacy Policy</small>
+                                                                                </span>
+                                                                                <span class="description mb-0">Commitment to Confidentiality.</span>
+                                                                            </a>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <ul
+                                                                    class="btns_group p-0 unordered_list justify-content-start">
+                                                                    <li>
+                                                                        <a href="contact.html" class="thm-btn thm-btn--aso megamenu-btn thm-btn--header-black">Get free consultation</a>
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="review_short_info_2">
+                                                                            <div class="review_admin_logo">
+                                                                                <img src="assets/img/logo/client-logo.svg" alt="">
+                                                                            </div>
+                                                                            <div class="review_info_content">
+                                                                                <ul
+                                                                                    class="rating_block unordered_list">
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                </ul>
+                                                                                <div class="review_counter">From
+                                                                                    <b>200+</b> reviews</div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </li>
+                                                                    <li>
+                                                                        <div class="review_short_info_2">
+                                                                            <div class="review_admin_logo">
+                                                                                <img src="assets/img/logo/client-logo2.svg" alt="">
+                                                                            </div>
+                                                                            <div class="review_info_content">
+                                                                                <ul
+                                                                                    class="rating_block unordered_list">
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                    <li><i
+                                                                                            class="fas fa-star"></i>
+                                                                                    </li>
+                                                                                </ul>
+                                                                                <div class="review_counter">From
+                                                                                    <b>200+</b> reviews</div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </li>
+                                                                </ul>
+                                                            </div>
+                                                            <div class="col-xl-3">
+                                                                <div class="autpr_box">
+                                                                    <div class="site_author">
+                                                                        <div class="author_box">
+                                                                            <div class="author_image bg-light">
+                                                                                <img src="assets/img/bg/avatar.png" alt="">
+                                                                            </div>
+                                                                            <div class="author_box_content">
+                                                                                <h3 class="author_name text-white">
+                                                                                    Maverick Phoenix</h3>
+                                                                                <span
+                                                                                    class="author_designation text-white">CEO
+                                                                                    At Innomax</span>
+                                                                            </div>
+                                                                        </div>
+                                                                        <p class="mb-0 text-white">
+                                                                            “As a CEO at innomax  I have been voice crying in the wilderness,  trying to make requirements clear, use every minute to deliver the  result, and not reinvent the wheel. Here at innomax, I made that possible for the clients”. </p>
+                                                                            <div class="author_box_quote">
+                                                                                <img src="assets/img/icon/quote.png" alt="">
+                                                                            </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
                                             </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children megamenu">
+                                    <a href="service.html"><span>Services</span></a>
+                                    <ul class="submenu">
+                                        <li>
+                                            <div class="mega_menu_wrapper">
+                                                <div class="container">
+                                                    <div class="mega_menu_wrapper_inner megamenu_widget_wrapper">
+                                                        <div class="row justify-content-lg-between">
+                                                            <div class="col-xl-8">
+                                                                <div class="megamenu_widget_inner">
+                                                                    <div class="row">
+                                                                        <div class="col-xl-6">
+                                                                            <div class="megamenu_widget">
+                                                                                <ul class="icon_list unordered_list_block">
+                                                                                    <li>
+                                                                                        <a href="service-details.html">
+                                                                                            <span class="icon_list_text">International SEO</span>
+                                                                                        </a>
+                                                                                    </li>
+                                                                                    <li>
+                                                                                        <a href="service-details.html">
+                                                                                            <span class="icon_list_text">Niche research</span>
+                                                                                        </a>
+                                                                                    </li>
+                                                                                    <li>
+                                                                                        <a href="service-details.html">
+                                                                                            <span class="icon_list_text">Link building </span>
+                                                                                        </a>
+                                                                                    </li>
+                                                                                    <li>
+                                                                                        <a href="service-details.html">
+                                                                                            <span class="icon_list_text">Enterprise SEO</span>
+                                                                                        </a>
+                                                                                    </li>
+                                                                                </ul>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="col-xl-6">
+                                                                            <div class="megamenu_widget">
+                                                                                <ul class="icon_list unordered_list_block">
+                                                                                    <li>
+                                                                                        <a href="service-details.html">
+                                                                                            <span class="icon_list_text">Penalty recovery</span>
+                                                                                        </a>
+                                                                                    </li>
+                                                                                    <li>
+                                                                                        <a href="service-details.html">
+                                                                                            <span class="icon_list_text">Content optimization</span>
+                                                                                        </a>
+                                                                                    </li>
+                                                                                    <li>
+                                                                                        <a href="service-details.html">
+                                                                                            <span class="icon_list_text">Technical SEO</span>
+                                                                                        </a>
+                                                                                    </li>
+                                                                                    <li>
+                                                                                        <a href="service-details.html">
+                                                                                            <span class="icon_list_text">Competitor analysis</span>
+                                                                                        </a>
+                                                                                    </li>
+                                                                                </ul>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="social_area">
+                                                                    <div class="social_inner ul_li">
+                                                                        <h5>Follow Us:</h5>
+                                                                        <ul class="social_icons_block unordered_list">
+                                                                            <li>
+                                                                              <a href="#!">
+                                                                                <i class="fab fa-facebook-f"></i>
+                                                                              </a>
+                                                                            </li>
+                                                                            <li>
+                                                                              <a href="#!">
+                                                                                <i class="fab fa-linkedin-in"></i>
+                                                                              </a>
+                                                                            </li>
+                                                                            <li>
+                                                                              <a href="#!">
+                                                                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                                    <path d="M10.6774 7.62177L17.2342 0H15.6805L9.98719 6.61788L5.43998 0H0.195312L7.07159 10.0074L0.195312 18H1.74916L7.76141 11.0113L12.5636 18H17.8083L10.677 7.62177H10.6774ZM8.54921 10.0956L7.8525 9.09906L2.30903 1.16971H4.69564L9.16929 7.56895L9.866 8.56546L15.6812 16.8835H13.2946L8.54921 10.096V10.0956Z" fill="#0C111D" />
+                                                                                  </svg>
+                                                                              </a>
+                                                                            </li>
+                                                                            <li>
+                                                                              <a href="#!">
+                                                                                <i class="fab fa-dribbble"></i>
+                                                                              </a>
+                                                                            </li>
+                                                                          </ul>
+                                                                    </div>
+                                                                    <p class="career_link m-0">Looking for new career? <a href="career.html">We’re Hiring</a></p>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-xl-3">
+                                                                <div class="megamenu_case">
+                                                                    <h3>Software</h3>
+                                                                    <h4>Madical SEO success..</h4>
+                                                                    <img src="assets/img/casestudy/mm_img.png" alt="">
+                                                                    <a class="megamenu_btn" href="casestudy.html">
+                                                                        <span class="btn_label">Read casestudy</span>
+                                                                        <span class="btn_icon">
+                                                                            <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                                <path d="M13 1C13 0.447715 12.5523 2.00008e-07 12 -5.28728e-08L3 7.47917e-07C2.44771 4.10743e-07 2 0.447716 2 1C2 1.55228 2.44772 2 3 2L11 2L11 10C11 10.5523 11.4477 11 12 11C12.5523 11 13 10.5523 13 10L13 1ZM1.70711 12.7071L12.7071 1.70711L11.2929 0.292894L0.292893 11.2929L1.70711 12.7071Z" fill="white" />
+                                                                              </svg>
+                                                                        </span>
+                                                                    </a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children">
+                                    <a href="casestudy.html"><span>Casestudy</span></a>
+                                    <ul class="submenu">
+                                        <li><a href="casestudy.html"><span>Casestudy</span></a></li>
+                                        <li><a href="casestudy-details.html"><span>Casestudy Details</span></a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children">
+                                    <a href="blog.html"><span>Blog</span></a>
+                                    <ul class="submenu">
+                                        <li><a href="blog.html"><span>Blog</span></a></li>
+                                        <li><a href="blog-details.html"><span>Blog Details</span></a></li>
+                                    </ul>
+                                </li>
+                                <li class="active"><a href="contact.html"><span>Contact</span></a></li>
+                            </ul>
+                        </nav>
+                        <div class="xb-header-wrap">
+                            <div class="xb-header-menu">
+                                <div class="xb-header-menu-scroll lenis lenis-smooth">
+                                    <div class="xb-menu-close xb-hide-xl xb-close"></div>
+                                    <div class="xb-logo-mobile xb-hide-xl">
+                                        <a href="index.html" rel="home"><img src="assets/img/logo/logo-black.svg" alt=""></a>
+                                    </div>
+                                    <div class="xb-header-mobile-search xb-hide-xl">
+                                        <form role="search" action="#">
+                                            <input type="text" placeholder="Search..." name="s"
+                                                class="search-field">
+                                            <button class="search-submit" type="submit"><i class="far fa-search"></i></button>
                                         </form>
                                     </div>
+                                    <nav class="xb-header-nav">
+                                        <ul class="xb-menu-primary clearfix">
+                                            <li class="menu-item menu-item-has-children active">
+                                                <a href="#!"><span>Home</span></a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="index.html"><span>SEO Agency</span></a></li>
+                                                    <li><a href="home-2.html"><span>It Services</span></a></li>
+                                                    <li><a href="home-3.html"><span>AI & Data Solutions</span></a></li>
+                                                    <li><a href="home-4.html"><span>Cyber Security</span></a></li>
+                                                    <li><a href="home-5.html"><span>Cloud and Devops</span></a></li>
+                                                    <li><a href="home-6.html"><span>Help desk SaaS</span></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item menu-item-has-children megamenu">
+                                                <a href="#!"><span>Company</span></a>
+                                                <ul class="sub-menu">
+                                                    <li>
+                                                        <div class="mega_menu_wrapper">
+                                                            <div class="container">
+                                                                <div class="mega_menu_wrapper_inner">
+                                                                    <div class="row">
+                                                                        <div class="col-xl-9">
+                                                                            <div class="megamenu_pages_wrapper mb-5">
+                                                                                <div class="row g-10">
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2" href="about.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_01.svg" alt="">
+                                                                                                </small>
+                                                                                                <small class="iconbox_title">About Us</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">
+                                                                                                Learn more about Innomax
+                                                                                            </span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2" href="pricing.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_02.svg" alt="">
+                                                                                                </small>
+                                                                                                <small class="iconbox_title">Our Pricing</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">
+                                                                                                Streamlined Pricing </span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2" href="team.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_03.svg" alt="">
+                                                                                                </small>
+                                                                                                <small class="iconbox_title">Our team</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">
+                                                                                                We are friendly Join our team.
+                                                                                            </span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2"
+                                                                                            href="service.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_04.svg" alt="">
+                                                                                                </small>
+                                                                                                <small class="iconbox_title">Services</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">
+                                                                                                Happy to help you!
+                                                                                            </span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2"
+                                                                                            href="service-details.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_05.svg" alt="">
+                                                                                                </small>
+                                                                                                <small
+                                                                                                    class="iconbox_title">Services details</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">
+                                                                                                Happy to help you!
+                                                                                            </span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2"
+                                                                                            href="casestudy.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_06.svg" alt="">
+                                                                                                </small>
+                                                                                                <small
+                                                                                                    class="iconbox_title">Casestudy</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">
+                                                                                                Explore our all casestudy.
+                                                                                            </span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2" href="career.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_07.svg" alt="">
+                                                                                                </small>
+                                                                                                <small
+                                                                                                    class="iconbox_title">Career</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">
+                                                                                                Happy to help you! </span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2"
+                                                                                            href="career-details.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_08.svg" alt="">
+                                                                                                </small>
+                                                                                                <small class="iconbox_title">Career details</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0"> We are friendly Join our team.</span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2"
+                                                                                            href="casestudy-details.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_09.svg" alt="">
+                                                                                                </small>
+                                                                                                <small
+                                                                                                    class="iconbox_title">Casestudy details</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">Explore our all casestudy.</span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2" href="terms-conditions.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_10.svg" alt="">
+                                                                                                </small>
+                                                                                                <small
+                                                                                                    class="iconbox_title">Terms & Conditions</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">Your Rights and Responsibilities.</span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                    <div class="col-xl-4 col-lg-12">
+                                                                                        <a class="iconbox_block_2"
+                                                                                            href="privacy-policy.html">
+                                                                                            <span class="icon_title_wrap">
+                                                                                                <small class="iconbox_icon">
+                                                                                                    <img src="assets/img/icon/m_11.svg" alt="">
+                                                                                                </small>
+                                                                                                <small class="iconbox_title">Privacy Policy</small>
+                                                                                            </span>
+                                                                                            <span class="description mb-0">Commitment to Confidentiality.</span>
+                                                                                        </a>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                            <ul
+                                                                                class="btns_group p-0 unordered_list justify-content-start">
+                                                                                <li>
+                                                                                    <a href="contact.html" class="thm-btn thm-btn--aso megamenu-btn thm-btn--header-black">Get free consultation</a>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="review_short_info_2">
+                                                                                        <div class="review_admin_logo">
+                                                                                            <img src="assets/img/logo/client-logo.svg" alt="">
+                                                                                        </div>
+                                                                                        <div class="review_info_content">
+                                                                                            <ul class="rating_block unordered_list ul_li">
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                            </ul>
+                                                                                            <div class="review_counter">From
+                                                                                                <b>200+</b> reviews</div>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="review_short_info_2">
+                                                                                        <div class="review_admin_logo">
+                                                                                            <img src="assets/img/logo/client-logo2.svg" alt="">
+                                                                                        </div>
+                                                                                        <div class="review_info_content">
+                                                                                            <ul
+                                                                                                class="rating_block unordered_list ul_li">
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                                <li><i
+                                                                                                        class="fas fa-star"></i>
+                                                                                                </li>
+                                                                                            </ul>
+                                                                                            <div class="review_counter">From
+                                                                                                <b>200+</b> reviews</div>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </li>
+                                                                            </ul>
+                                                                        </div>
+                                                                        <div class="col-xl-3">
+                                                                            <div class="autpr_box">
+                                                                                <div class="site_author">
+                                                                                    <div class="author_box">
+                                                                                        <div class="author_image bg-light">
+                                                                                            <img src="assets/img/bg/avatar.png" alt="">
+                                                                                        </div>
+                                                                                        <div class="author_box_content">
+                                                                                            <h3 class="author_name text-white">
+                                                                                                Maverick Phoenix</h3>
+                                                                                            <span
+                                                                                                class="author_designation text-white">CEO
+                                                                                                At Innomax</span>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                    <p class="mb-0 text-white">
+                                                                                        “As a CEO at innomax  I have been voice crying in the wilderness,  trying to make requirements clear, use every minute to deliver the  result, and not reinvent the wheel. Here at innomax, I made that possible for the clients”. </p>
+                                                                                        <div class="author_box_quote">
+                                                                                            <img src="assets/img/icon/quote.png" alt="">
+                                                                                        </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item menu-item-has-children megamenu">
+                                                <a href="#!"><span>Services</span></a>
+                                                <ul class="sub-menu">
+                                                    <li>
+                                                        <div class="mega_menu_wrapper">
+                                                            <div class="container">
+                                                                <div class="mega_menu_wrapper_inner megamenu_widget_wrapper">
+                                                                    <div class="row justify-content-lg-between">
+                                                                        <div class="col-xl-8">
+                                                                            <div class="megamenu_widget_inner">
+                                                                                <div class="row">
+                                                                                    <div class="col-xl-6">
+                                                                                        <div class="megamenu_widget">
+                                                                                            <ul class="icon_list unordered_list_block">
+                                                                                                <li>
+                                                                                                    <a href="service-details.html">
+                                                                                                        <span class="icon_list_text">International SEO</span>
+                                                                                                    </a>
+                                                                                                </li>
+                                                                                                <li>
+                                                                                                    <a href="service-details.html">
+                                                                                                        <span class="icon_list_text">Niche research</span>
+                                                                                                    </a>
+                                                                                                </li>
+                                                                                                <li>
+                                                                                                    <a href="service-details.html">
+                                                                                                        <span class="icon_list_text">Link building </span>
+                                                                                                    </a>
+                                                                                                </li>
+                                                                                                <li>
+                                                                                                    <a href="service-details.html">
+                                                                                                        <span class="icon_list_text">Enterprise SEO</span>
+                                                                                                    </a>
+                                                                                                </li>
+                                                                                            </ul>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                    <div class="col-xl-6">
+                                                                                        <div class="megamenu_widget">
+                                                                                            <ul class="icon_list unordered_list_block">
+                                                                                                <li>
+                                                                                                    <a href="service-details.html">
+                                                                                                        <span class="icon_list_text">Penalty recovery</span>
+                                                                                                    </a>
+                                                                                                </li>
+                                                                                                <li>
+                                                                                                    <a href="service-details.html">
+                                                                                                        <span class="icon_list_text">Content optimization</span>
+                                                                                                    </a>
+                                                                                                </li>
+                                                                                                <li>
+                                                                                                    <a href="service-details.html">
+                                                                                                        <span class="icon_list_text">Technical SEO</span>
+                                                                                                    </a>
+                                                                                                </li>
+                                                                                                <li>
+                                                                                                    <a href="service-details.html">
+                                                                                                        <span class="icon_list_text">Competitor analysis</span>
+                                                                                                    </a>
+                                                                                                </li>
+                                                                                            </ul>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="social_area">
+                                                                                <div class="social_inner ul_li">
+                                                                                    <h5>Follow Us:</h5>
+                                                                                    <ul class="social_icons_block unordered_list">
+                                                                                        <li>
+                                                                                          <a href="#!">
+                                                                                            <i class="fab fa-facebook-f"></i>
+                                                                                          </a>
+                                                                                        </li>
+                                                                                        <li>
+                                                                                          <a href="#!">
+                                                                                            <i class="fab fa-linkedin-in"></i>
+                                                                                          </a>
+                                                                                        </li>
+                                                                                        <li>
+                                                                                          <a href="#!">
+                                                                                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                                                <path d="M10.6774 7.62177L17.2342 0H15.6805L9.98719 6.61788L5.43998 0H0.195312L7.07159 10.0074L0.195312 18H1.74916L7.76141 11.0113L12.5636 18H17.8083L10.677 7.62177H10.6774ZM8.54921 10.0956L7.8525 9.09906L2.30903 1.16971H4.69564L9.16929 7.56895L9.866 8.56546L15.6812 16.8835H13.2946L8.54921 10.096V10.0956Z" fill="#0C111D" />
+                                                                                              </svg>
+                                                                                          </a>
+                                                                                        </li>
+                                                                                        <li>
+                                                                                          <a href="#!">
+                                                                                            <i class="fab fa-dribbble"></i>
+                                                                                          </a>
+                                                                                        </li>
+                                                                                      </ul>
+                                                                                </div>
+                                                                                <p class="career_link m-0">Looking for new career? <a href="career.html">We’re Hiring</a></p>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="col-xl-3">
+                                                                            <div class="megamenu_case">
+                                                                                <h3>Software</h3>
+                                                                                <h4>Madical SEO success..</h4>
+                                                                                <img src="assets/img/casestudy/mm_img.png" alt="">
+                                                                                <a class="megamenu_btn" href="casestudy.html">
+                                                                                    <span class="btn_label">Read casestudy</span>
+                                                                                    <span class="btn_icon">
+                                                                                        <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                                            <path d="M13 1C13 0.447715 12.5523 2.00008e-07 12 -5.28728e-08L3 7.47917e-07C2.44771 4.10743e-07 2 0.447716 2 1C2 1.55228 2.44772 2 3 2L11 2L11 10C11 10.5523 11.4477 11 12 11C12.5523 11 13 10.5523 13 10L13 1ZM1.70711 12.7071L12.7071 1.70711L11.2929 0.292894L0.292893 11.2929L1.70711 12.7071Z" fill="white" />
+                                                                                          </svg>
+                                                                                    </span>
+                                                                                </a>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item menu-item-has-children">
+                                                <a href="casestudy.html"><span>Casestudy</span></a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="casestudy.html"><span>Casestudy</span></a></li>
+                                                    <li><a href="casestudy-details.html"><span>Casestudy Details</span></a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item menu-item-has-children">
+                                                <a href="blog.html"><span>Blog</span></a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="blog.html"><span>Blog</span></a></li>
+                                                    <li><a href="blog-details.html"><span>Blog Details</span></a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a href="contact.html"><span>Contact</span></a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                            <div class="xb-header-menu-backdrop"></div>
+                        </div>
+                    </div>
+                    <div class="header-bar-mobile side-menu d-xl-none">
+                        <a class="xb-nav-mobile" href="javascript:void(0);">
+                            <i class="far fa-bars"></i>
+                        </a>
+                    </div>
+                    <div class="header-contact d-none d-md-block">
+                        <a href="contact.html" class="thm-btn thm-btn--aso thm-btn--header-black">Let’s talk
+                            <img src="assets/img/icon/sms-white-icon01.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header end -->
+
+    <!-- main area start  -->
+    <main>
+        <!-- page title start  -->
+         <section class="page-title  pt-200 pos-rel bg_img" data-background="assets/img/bg/page_bg01.jpg">
+            <div class="container">
+                <div class="page-title-wrap sd-title-wrap">
+                    <div class="row mt-none-30 align-items-end">
+                        <div class="col-lg-9 mt-30">
+                            <div class="page-title-box">
+                                <span class="sub-title"><img src="assets/img/icon/music-icon.svg" alt=""> Contact us</span>
+                                <h2 class="title">Connect with our team for <br> innovative solutions and <br> your digital success</h2>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 mt-30">
+                            <div class="sd-right-img pos-rel">
+                                <img src="assets/img/hero/contact-img.png" alt="">
+                                <div class="sd-arrow-shape style-3">
+                                    <img class="xbzoominzoomup" src="assets/img/shape/brd_shape.png" alt="">
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="footer-bottom centred">
-                <div class="auto-container">
-                    <div class="copyright"><p>Copyright &copy; 2023 <a href="index.html">Sensai</a>, Inc. All Rights Reserved</p></div>
+         </section>
+        <!-- page title end  -->
+
+        <!-- contact start  -->
+         <div class="contact pt-85">
+            <div class="container">
+                <div class="row pb-130 mt-none-30">
+                    <div class="col-lg-8 mt-30">
+                        <div class="cs-contact-wrap cs-contact-form cd-contact-form item-contact_form">
+                            <h2 class="xb-title">Send us a message</h2>
+                            <p class="xb-content">Give us a chance to serve and bring magic to your brand.</p>
+                            <form action="#!" class="contact-form">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="input-field">
+                                            <label for="text1">Name*</label>
+                                            <div class="input-box">
+                                                <input type="text" name="text" id="text1">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="input-field">
+                                            <label for="text2">Email*</label>
+                                            <div class="input-box">
+                                                <input type="email" name="gmail" id="text2">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-12">
+                                        <div class="input-field">
+                                            <label for="text3">Phone*</label>
+                                            <div class="input-box">
+                                                <input type="tel" name="number" id="text3">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-12">
+                                        <div class="input-field text-field">
+                                            <label for="text5">Message</label>
+                                            <div class="input-box">
+                                                <textarea name="massage" id="text5"></textarea>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cp-det-btn mt-20 d-grid">
+                                    <button class="cp-btn">Send us a message <i class="fal fa-arrow-right"></i></button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mt-30">
+                        <div class="item-contact_info">
+                            <div class="xb-item--inner">
+                                <div class="xb-item--top">
+                                    <h3 class="xb-item--title">Contact Info</h3>
+                                    <span class="xb-item--hotline"><img src="assets/img/icon/call-calling.svg" alt=""> +(1) 1230 452 8597</span>
+                                    <span class="xb-item--email"><img src="assets/img/icon/icon-sms.svg" alt=""> innomax@example.com</span>
+                                    <ul class="social_icons_block list-unstyled ul_li">
+                                        <li><a aria-label="Facebook" href="#!"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li>
+                                            <a aria-label="Twitter" href="#!"><svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M13.3872 0H15.9952L10.299 7.20048L17 17H11.7545L7.64298 11.0582L2.94415 17H0.332464L6.42395 9.29688L0 0H5.37853L9.09105 5.43101L13.3872 0ZM12.4711 15.2755H13.9155L4.5917 1.63462H3.0402L12.4711 15.2755Z" fill="#0C111D" />
+                                            </svg></a>
+                                        </li>
+                                        <li><a aria-label="Linkedin" href="#!"><i class="fab fa-linkedin-in"></i></a></li>
+                                     </ul>
+                                </div>
+                                <div class="contact-info_widget">
+                                    <h3 class="xb-title">United states office</h3>
+                                    <span class="xb-location">Sunshine example park, Floor <br> No 05A,Sector-94,</span>
+                                </div>
+                                <div class="contact-info_widget">
+                                    <h3 class="xb-title">United kingdom office</h3>
+                                    <span class="xb-location">12 Buckingham Rd, example <br> Thwaite, HG3 4 TY, UK Contact</span>
+                                </div>
+                                <hr class="breack-line">
+                                <div class="contact-info_widget">
+                                    <h3 class="xb-title">our office open time</h3>
+                                    <span class="xb-location">Mon - Sat : 8.00-5.00 <br> Sunday : Closed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+        <!-- contact end  -->
+
+        <!-- google map start  -->
+        <div class="gmap_canvas bg-light">
+            <iframe src="https://maps.google.com/maps?q=2880%20Broadway,%20New%20York&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+        </div>
+        <!-- google map end  -->
+
+        <!-- cta section start  -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-wrap">
+                    <div class="cta-inner ul_li_between">
+                        <div class="xb-item--holder wow fadeInLeft" data-wow-delay="100ms" data-wow-duration="600ms">
+                            <h2 class="xb-item--title">Stop wasting money on bad SEO.</h2>
+                            <span class="xb-item--content">Book a free consultation for the SEO results you need.</span>
+                            <div class="xb-btn mt-45">
+                                <a href="contact.html" class="thm-btn thm-btn--aso thm-btn--aso_white">Book a free consultation</a>
+                            </div>
+                        </div>
+                        <div class="cta-right_img wow fadeInRight" data-wow-delay="150ms" data-wow-duration="600ms">
+                            <img class="updown" src="assets/img/cta/clip-bord.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- cta section end  --> 
+
+    </main>
+    <!-- main area end  -->
+    
+        <!-- footer strt -->
+        <footer class="footer footer-style-two pt-200 bg_img pos-rel" data-bg-color="#0c111d">
+            <div class="container">
+                <div class="xb-footer pt-120">
+                    <div class="footer-info ul_li_between">
+                        <div class="info-item ul_li">
+                            <div class="xb-item--icon">
+                                <span><img src="assets/img/icon/sms-white.svg" alt=""></span>
+                            </div>
+                            <div class="xb-item--holder">
+                                <p class="xb-item--content">Write to us</p>
+                                <h4 class="xb-item--title">innomax@gmail.com</h4>
+                            </div>
+                        </div>
+                        <div class="info-item ul_li">
+                            <div class="xb-item--icon clr-blue">
+                                <span><img src="assets/img/icon/call-white.svg" alt=""></span>
+                            </div>
+                            <div class="xb-item--holder">
+                                <p class="xb-item--content">Call Us (USA)</p>
+                                <h4 class="xb-item--title">+(1) 1230 452 8597</h4>
+                            </div>
+                        </div>
+                        <div class="info-item ul_li">
+                            <div class="xb-item--icon clr-sky">
+                                <span><img src="assets/img/icon/location.svg" alt=""></span>
+                            </div>
+                            <div class="xb-item--holder">
+                                <p class="xb-item--content">Our Office</p>
+                                <h4 class="xb-item--title">Waterloo,Park,Australia</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-inner mt-70 mb-100 ul_li_between align-items-start">
+                        <div class="sa-newslatter footer-widget">
+                            <span class="xb-item--sub-title">Newsletter</span>
+                            <p class="xb-item--content clr-white">Sign up to techco weekly newsletter to get the latest
+                                updates.</p>
+                            <div class="xb-item--input_field pos-rel">
+                                <input type="email" name="gmail" id="text6" placeholder="enter your email">
+                                <div class="img"><img src="assets/img/icon/sms02.svg" alt=""></div>
+                                <button type="submit" class="xb-item--btn"><i class="fas fa-paper-plane"></i></button>
+                            </div>
+                            <span class="xb-item--text">By continuing, you agree to innomax <a href="#!">Terms</a> of
+                                Use and <a href="#!">Privacy Policy</a></span>
+                        </div>
+                        <div class="footer-widget">
+                            <span class="xb-item--sub-title">Company</span>
+                            <ul class="xb-item--holder list-unstyled">
+                                <li class="xb-item--list"><a href="#!">About us</a></li>
+                                <li class="xb-item--list"><a href="#!">Contact us</a></li>
+                                <li class="xb-item--list"><a href="#!">Price table</a></li>
+                                <li class="xb-item--list"><a href="#!">Our blog</a></li>
+                                <li class="xb-item--list"><a href="#!">Team member</a></li>
+                                <li class="xb-item--list"><a href="#!">Our Cases</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-widget">
+                            <span class="xb-item--sub-title">Our Services</span>
+                            <ul class="xb-item--holder list-unstyled">
+                                <li class="xb-item--list"><a href="#!">SEO copywriting</a></li>
+                                <li class="xb-item--list"><a href="#!">Managed SEO</a></li>
+                                <li class="xb-item--list"><a href="#!">Small business SEO</a></li>
+                                <li class="xb-item--list"><a href="#!">Monthly SEO</a></li>
+                                <li class="xb-item--list"><a href="#!"> National SEO</a></li>
+                                <li class="xb-item--list"><a href="#!">Technical SEO</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-widget">
+                            <span class="xb-item--sub-title">Our Industries</span>
+                            <ul class="xb-item--holder list-unstyled">
+                                <li class="xb-item--list"><a href="#!">Healthcare</a></li>
+                                <li class="xb-item--list"><a href="#!">Lawyers</a></li>
+                                <li class="xb-item--list"><a href="#!">Real estate</a></li>
+                                <li class="xb-item--list"><a href="#!">Insurance</a></li>
+                                <li class="xb-item--list"><a href="#!">Crypto</a></li>
+                                <li class="xb-item--list"><a href="#!">Automotive</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-copyright mt-70 ul_li_between">
+                        <p class="copyright mt-20">Copyright © 2024 <a href="index.html">innomax</a>. All rights
+                            reserved.</p>
+                        <ul class="footer-link ul_li mt-20">
+                            <li><span>Follow us :</span></li>
+                            <li><a href="#!"><i class="fab fa-twitter"></i></a></li>
+                            <li><a href="#!"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="#!"><i class="fab fa-linkedin-in"></i></a></li>
+                            <li><a href="#!"><i class="fab fa-youtube"></i></a></li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </footer>
-        <!-- main-footer end -->
+        <!-- footer end -->
 
+</div>
 
+<!-- jquery include -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/swiper.min.js"></script>
+<script src="assets/js/slick.min.js"></script>
+<script src="assets/js/gsap.js"></script>
+<script src="assets/js/wow.min.js"></script>
+<script src="assets/js/appear.js"></script>
+<script src="assets/js/parallaxie.js"></script>
+<script src="assets/js/parallax-scroll.js"></script>
+<script src="assets/js/odometer.min.js"></script>
+<script src="assets/js/imagesloaded.pkgd.min.js"></script>
+<script src="assets/js/isotope.pkgd.min.js"></script>
+<script src="assets/js/cursor-bundle.js"></script>
+<script src="assets/js/easing.min.js"></script>
+<script src="assets/js/scrollspy.js"></script>
+<script src="assets/js/jquery.nice-select.min.js"></script>
+<script src="assets/js/jquery.marquee.min.js"></script>
+<script src="assets/js/jquery.magnific-popup.min.js"></script>
+<script src="assets/js/main.js"></script>
 
-        <!--Scroll to top-->
-        <div class="scroll-to-top">
-            <div>
-                <div class="scroll-top-inner">
-                    <div class="scroll-bar">
-                        <div class="bar-inner"></div>
-                    </div>
-                    <div class="scroll-bar-text">Go To Top</div>
-                </div>
-            </div>
-        </div>
-        <!-- Scroll to top end -->
-        
-    </div>
+</body>
 
-
-    <!-- jequery plugins -->
-    <script src="assets/js/jquery.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-    <script src="assets/js/owl.js"></script>
-    <script src="assets/js/wow.js"></script>
-    <script src="assets/js/validation.js"></script>
-    <script src="assets/js/jquery.fancybox.js"></script>
-    <script src="assets/js/appear.js"></script>
-    <script src="assets/js/isotope.js"></script>
-    <script src="assets/js/jquery.nice-select.min.js"></script>
-    <script src="assets/js/aos.js"></script>
-    <script src="assets/js/plugins.js"></script>
-    <script src="assets/js/jquery-ui.js"></script>
-    <script src="assets/js/product-filter.js"></script>
-    <script src="assets/js/bxslider.js"></script>
-    <script src="assets/js/jquery.bootstrap-touchspin.js"></script>
-
-    <!-- main-js -->
-    <script src="assets/js/script.js"></script>
-
-</body><!-- End of .page_wrapper -->
 </html>
